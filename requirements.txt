@@ -11,6 +11,7 @@ langchain-chroma
 wikipedia
 youtube-transcript-api
 langchain-groq
+langchain-google
 fastapi
 langserve
 python-dotenv
