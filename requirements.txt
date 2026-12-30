@@ -12,6 +12,7 @@ wikipedia
 youtube-transcript-api
 langchain-groq
 langchain-google
+langchain-google-genai
 fastapi
 langserve
 python-dotenv
