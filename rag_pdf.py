@@ -4,6 +4,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_chroma import Chroma
 import streamlit as st 
+import os
+import tempfile
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
@@ -29,10 +31,17 @@ if api_key:
         
     uploaded_file = st.file_uploader('Upload Your PDFs: ',type='pdf')
     
-    if uploaded_file:
-        temp_pdf = '/temp.pdf'
-        with open(temp_pdf, 'wb') as f:
-            f.write(uploaded_file.getvalue())
+    if uploaded_file is not None:
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+            tmp.write(uploaded_file.getbuffer())
+            temp_pdf = tmp.name
+    
+        try:
+            # Pass temp_pdf to PyPDFLoader(temp_pdf) here
+            ...
+        finally:
+            if os.path.exists(temp_pdf):
+                os.remove(temp_pdf)
         
         loader = PyPDFLoader(temp_pdf)
         documents = loader.load()
