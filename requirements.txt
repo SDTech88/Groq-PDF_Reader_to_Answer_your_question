@@ -6,7 +6,7 @@ pypdf
 langchain-openai
 langchain-huggingface
 faiss-cpu
-chromadb
+chroma
 langchain-chromadb
 wikipedia
 youtube-transcript-api
