@@ -6,8 +6,8 @@ pypdf
 langchain-openai
 langchain-huggingface
 faiss-cpu
-chroma
-langchain-chromadb
+chromadb
+langchain-chroma
 wikipedia
 youtube-transcript-api
 langchain-groq
