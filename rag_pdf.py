@@ -35,7 +35,7 @@ if not google_api_key:
 
 embd = GoogleGenerativeAIEmbeddings(
     model="gemini-embedding-001",
-    google_api_key="AQ.Ab8RN6K2LcEf0i9KqVekD0xouHwHbpHlMTRCtxsygTNldMHhcQ",
+    google_api_key=google_api_key,
     output_dimensionality=768,
 )
 model = ChatGroq(model="openai/gpt-oss-120b", groq_api_key=groq_api_key)
