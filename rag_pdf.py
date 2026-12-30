@@ -34,7 +34,7 @@ if not google_api_key:
     st.stop()
 
 embd = GoogleGenerativeAIEmbeddings(
-    model="gemini-embedding-2-preview",
+    model="gemini-embedding-2",
     google_api_key=google_api_key,
     output_dimensionality=768,
 )
