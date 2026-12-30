@@ -18,7 +18,7 @@ st.title("conversation RAG with PDF + Message history using GROQ")
 
 api_key = st.text_input('Provide with the GROQ API keay', type='password')
 
-embd = GoogleGenerativeAIEmbeddings(model='gemini-embedding-001', output_dimensionality= 32)
+embd = GoogleGenerativeAIEmbeddings(model='gemini-embedding-001',GEMINI_API_KEY='AQ.Ab8RN6K2LcEf0i9KqVekD0xouHwHbpHlMTRCtxsygTNldMHhcQ', output_dimensionality= 32)
 
 if api_key:
     model = ChatGroq(model='openai/gpt-oss-120b', groq_api_key = api_key)
