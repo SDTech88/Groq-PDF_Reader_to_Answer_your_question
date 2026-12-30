@@ -18,14 +18,14 @@ load_dotenv()
 st.title("Conversational RAG with PDF + Message History using GROQ")
 
 groq_api_key = st.text_input("Provide the GROQ API key", type="password")
-google_api_key = (
+# google_api_key = (
     st.secrets.get("GOOGLE_API_KEY")
     or st.secrets.get("GEMINI_API_KEY")
     or os.getenv("GOOGLE_API_KEY")
     or os.getenv("GEMINI_API_KEY")
 )
 
-if not groq_api_key:
+if not groq_api_key: 
     st.info("Please enter your GROQ API key to continue.")
     st.stop()
 
@@ -34,8 +34,8 @@ if not google_api_key:
     st.stop()
 
 embd = GoogleGenerativeAIEmbeddings(
-    model='gemini-embedding-2-preview',
-    google_api_key=google_api_key,
+    model='gemini-embedding-001',
+    google_api_key='AQ.Ab8RN6K2LcEf0i9KqVekD0xouHwHbpHlMTRCtxsygTNldMHhcQ',
     output_dimensionality=768,
 )
 model = ChatGroq(model="openai/gpt-oss-120b", groq_api_key=groq_api_key)
