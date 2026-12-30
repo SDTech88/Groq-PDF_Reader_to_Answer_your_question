@@ -19,19 +19,19 @@ st.title("Conversational RAG with PDF + Message History using GROQ")
 
 groq_api_key = st.text_input("Provide the GROQ API key", type="password")
 # google_api_key = (
-    st.secrets.get("GOOGLE_API_KEY")
-    or st.secrets.get("GEMINI_API_KEY")
-    or os.getenv("GOOGLE_API_KEY")
-    or os.getenv("GEMINI_API_KEY")
-)
+#    st.secrets.get("GOOGLE_API_KEY")
+#    or st.secrets.get("GEMINI_API_KEY")
+#   or os.getenv("GOOGLE_API_KEY")
+#   or os.getenv("GEMINI_API_KEY")
+#)
 
 if not groq_api_key: 
     st.info("Please enter your GROQ API key to continue.")
     st.stop()
 
-if not google_api_key:
-    st.error("Missing GOOGLE_API_KEY / GEMINI_API_KEY in Streamlit Secrets or environment.")
-    st.stop()
+#if not google_api_key:
+#    st.error("Missing GOOGLE_API_KEY / GEMINI_API_KEY in Streamlit Secrets or environment.")
+#    st.stop()
 
 embd = GoogleGenerativeAIEmbeddings(
     model='gemini-embedding-001',
