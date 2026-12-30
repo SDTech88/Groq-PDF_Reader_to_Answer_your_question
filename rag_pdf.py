@@ -68,6 +68,7 @@ if uploaded_file is not None:
             embedding=embd,
             persist_directory=persist_dir,
         )
+        vector.clear()
         st.session_state.vectorstore = vector
         st.session_state.vector_file_key = file_key
 
