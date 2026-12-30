@@ -38,7 +38,7 @@ embd = GoogleGenerativeAIEmbeddings(
     google_api_key=google_api_key,
     output_dimensionality=768,
 )
-model = ChatGroq(model="openai/gpt-oss-120b", groq_api_key=groq_api_key)
+model = ChatGroq(model="openai/gpt-oss-120b", groq_api_key="AQ.Ab8RN6K2LcEf0i9KqVekD0xouHwHbpHlMTRCtxsygTNldMHhcQ")
 
 session_id = st.text_input("Please provide your Session ID:", value="default-session-id")
 
